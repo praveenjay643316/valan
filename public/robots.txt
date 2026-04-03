@@ -1,0 +1,31 @@
+# Robots.txt for Valan Travels
+# https://valantravels.in
+
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /services
+Allow: /fleet
+Allow: /packages
+Allow: /destinations
+Allow: /booking
+Allow: /contact
+Allow: /images/
+Allow: /favicon.ico
+Allow: /sitemap.xml
+
+# Block admin pages and API routes
+Disallow: /admin/
+Disallow: /api/
+Disallow: /signin/
+
+# Block temporary and system files
+Disallow: /_next/
+Disallow: /temp/
+Disallow: /.well-known/
+
+# Sitemap location
+Sitemap: https://valantravels.in/sitemap.xml
+
+# Crawl delay (optional - helps prevent server overload)
+Crawl-delay: 1

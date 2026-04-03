@@ -1,0 +1,18 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A4D8C;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#1E88E5;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#0D7DD9;stop-opacity:0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#heroGradient)"/>
+  <g opacity="0.1">
+    <path d="M0 540L480 360L960 540L1440 360L1920 540V1080H0V540Z" fill="white"/>
+  </g>
+  <g opacity="0.05">
+    <circle cx="1600" cy="200" r="100" fill="white"/>
+    <circle cx="300" cy="800" r="150" fill="white"/>
+    <circle cx="1200" cy="900" r="80" fill="white"/>
+  </g>
+</svg>
